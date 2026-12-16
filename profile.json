@@ -1,28 +1,28 @@
 {
   "username": "yashvaghasiya81",
   "name": "Yash Vaghasiya",
-  "accent": "#d7ff3c",
+  "accent": "#00f5d4",
   "roles": [
     "Azure Data Engineer",
-    "AI Engineer",
-    "Building Data & AI Solutions"
+    "AI & RAG Architect",
+    "Building Scalable Data Platforms"
   ],
   "chips": [
-    "PySpark",
     "Microsoft Fabric",
-    "Azure AI"
+    "PySpark & Databricks",
+    "Generative AI & MCP"
   ],
   "headlines": [
-    "Building scalable data pipelines and intelligent data solutions.",
-    "Exploring Generative AI, RAG, and AI Agents.",
-    "Turning complex data into meaningful insights."
+    "Architecting automated Medallion Lakehouses & real-time pipelines.",
+    "Building production RAG systems, AI agents, and MCP tools.",
+    "Transforming raw enterprise data into live intelligence."
   ],
-  "about": "I'm an Azure Data & AI Engineer passionate about building scalable data platforms, reliable ETL/ELT pipelines, and intelligent AI-powered applications. I work with Microsoft Fabric, Azure Data Factory, Databricks, PySpark, Python, and SQL to solve real-world data engineering challenges. I'm also exploring Generative AI, RAG architectures, AI agents, and Model Context Protocol (MCP). Here you'll find my projects, experiments, and contributions across Data Engineering and AI.",
-  "now": "Building data engineering projects, exploring Azure AI, RAG, AI agents, and distributed systems.",
+  "about": "Azure Data & AI Engineer specializing in end-to-end cloud data platforms, metadata-driven ETL/ELT pipelines, and agentic AI systems. Experienced across Microsoft Fabric, Databricks, PySpark, Azure Data Factory, and SQL—bridging modern data warehousing with Generative AI and RAG.",
+  "now": "Engineering real-time streaming lakehouses, AI agents, and distributed data workflows.",
   "links": [
-     {
+    {
       "kind": "website",
-      "label": "Live Portfolio",
+      "label": "Interactive Portfolio",
       "handle": "yashvaghasiya81.github.io",
       "url": "https://yashvaghasiya81.github.io"
     },
@@ -30,7 +30,7 @@
       "kind": "linkedin",
       "label": "LinkedIn",
       "handle": "in/yash-vaghasiya",
-      "url": "www.linkedin.com/in/yash-vaghasiya-dataeng"
+      "url": "https://www.linkedin.com/in/yash-vaghasiya/"
     },
     {
       "kind": "github",
@@ -39,19 +39,31 @@
       "url": "https://github.com/yashvaghasiya81"
     }
   ],
-  "work_subtitle": "engineering data, building intelligence",
+  "work_subtitle": "production pipelines & intelligent systems",
   "projects": [
     {
       "repo": "finrecon-databricks",
-      "description": "A financial reconciliation platform built with Databricks, PySpark, Delta Lake, and automated data processing workflows.",
+      "description": "Automated financial reconciliation engine built with Databricks, PySpark, and Delta Lake.",
       "language": "Python",
       "language_color": "#3572A5"
     },
     {
       "repo": "automated-medallion-architecture",
-      "description": "A metadata-driven data ingestion framework designed to automate Bronze, Silver, and Gold data processing.",
+      "description": "Metadata-driven ingestion framework orchestrating Bronze, Silver, and Gold lakehouse layers.",
       "language": "Python",
       "language_color": "#3572A5"
+    },
+    {
+      "repo": "DataVizpro",
+      "description": "Automated exploratory data analysis and machine learning reporting web application.",
+      "language": "Python",
+      "language_color": "#3572A5"
+    },
+    {
+      "repo": "Farm-Chain",
+      "description": "End-to-end supply chain tracking and analytics platform built with modern TypeScript.",
+      "language": "TypeScript",
+      "language_color": "#3178C6"
     }
   ],
   "tools": [

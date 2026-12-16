@@ -119,7 +119,7 @@ def render(d):
     weeks = d["weeks"]
     n = len(weeks)
     wx, wy, dx, dy = 11.2, 6.5, -11.2, 6.5  # one week step, one weekday step (isometric)
-    ox, oy, HMAX = 236, 238, 118
+    ox, oy, HMAX = 155, 238, 118
     mx = max(c["contributionCount"] for w in weeks for c in w["contributionDays"]) or 1
     cells = [(c, day["weekday"], day["contributionCount"], day["date"]) for c, w in enumerate(weeks) for day in w["contributionDays"]]
     cells.sort(key=lambda e: (e[0] + e[1], e[0]))
