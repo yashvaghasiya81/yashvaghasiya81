@@ -36,5 +36,5 @@
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=yashvaghasiya81&bg_color=090d16&color=94a3b8&line=00f5d4&point=ffffff&area=true&area_color=00f5d4&hide_border=true" alt="Contribution Activity Graph" />
+  <img src="profile/activity-wave.svg" width="100%" alt="Recent Contribution Activity Graph" />
 </p>

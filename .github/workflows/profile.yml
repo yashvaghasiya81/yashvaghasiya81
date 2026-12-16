@@ -1,4 +1,4 @@
-name: Update profile city and fish
+name: Update profile city and activity
 
 on:
   schedule:
@@ -13,22 +13,20 @@ jobs:
     permissions:
       contents: write
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v4
 
-      - name: 3D city with stats
-        run: python3 scripts/city.py ${{ github.repository_owner }} profile/city-3d.svg --accent "#d7ff3c"
+      - name: 3D city and recent activity wave
+        run: |
+          python3 scripts/city.py ${{ github.repository_owner }} profile/city-3d.svg --accent "#00f5d4"
+          python3 scripts/activity_wave.py ${{ github.repository_owner }} profile/activity-wave.svg
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-
-      - name: Fish tank on the contribution graph
-        run: python3 scripts/fish.py ${{ github.repository_owner }} profile/fish.svg --accent "#d7ff3c"
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Commit
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add profile/*.svg
-          git commit -m "Update profile city and fish" || exit 0
+          git commit -m "Update profile city and activity wave" || exit 0
           git push
