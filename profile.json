@@ -1,0 +1,65 @@
+{
+  "username": "yashvaghasiya81",
+  "name": "Yash Vaghasiya",
+  "accent": "#d7ff3c",
+  "roles": [
+    "Azure Data Engineer",
+    "AI Engineer",
+    "Building Data & AI Solutions"
+  ],
+  "chips": [
+    "PySpark",
+    "Microsoft Fabric",
+    "Azure AI"
+  ],
+  "headlines": [
+    "Building scalable data pipelines and intelligent data solutions.",
+    "Exploring Generative AI, RAG, and AI Agents.",
+    "Turning complex data into meaningful insights."
+  ],
+  "about": "I'm an Azure Data & AI Engineer passionate about building scalable data platforms, reliable ETL/ELT pipelines, and intelligent AI-powered applications. I work with Microsoft Fabric, Azure Data Factory, Databricks, PySpark, Python, and SQL to solve real-world data engineering challenges. I'm also exploring Generative AI, RAG architectures, AI agents, and Model Context Protocol (MCP). Here you'll find my projects, experiments, and contributions across Data Engineering and AI.",
+  "now": "Building data engineering projects, exploring Azure AI, RAG, AI agents, and distributed systems.",
+  "links": [
+    {
+      "kind": "linkedin",
+      "label": "LinkedIn",
+      "handle": "in/yash-vaghasiya",
+      "url": "www.linkedin.com/in/yash-vaghasiya-dataeng"
+    },
+    {
+      "kind": "github",
+      "label": "GitHub",
+      "handle": "@yashvaghasiya81",
+      "url": "https://github.com/yashvaghasiya81"
+    }
+  ],
+  "work_subtitle": "engineering data, building intelligence",
+  "projects": [
+    {
+      "repo": "finrecon-databricks",
+      "description": "A financial reconciliation platform built with Databricks, PySpark, Delta Lake, and automated data processing workflows.",
+      "language": "Python",
+      "language_color": "#3572A5"
+    },
+    {
+      "repo": "automated-medallion-architecture",
+      "description": "A metadata-driven data ingestion framework designed to automate Bronze, Silver, and Gold data processing.",
+      "language": "Python",
+      "language_color": "#3572A5"
+    }
+  ],
+  "tools": [
+    "py",
+    "azure",
+    "postgres",
+    "mongodb",
+    "kafka",
+    "fastapi",
+    "docker",
+    "git",
+    "github",
+    "linux",
+    "powershell",
+    "vscode"
+  ]
+}
