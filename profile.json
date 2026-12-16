@@ -20,6 +20,12 @@
   "about": "I'm an Azure Data & AI Engineer passionate about building scalable data platforms, reliable ETL/ELT pipelines, and intelligent AI-powered applications. I work with Microsoft Fabric, Azure Data Factory, Databricks, PySpark, Python, and SQL to solve real-world data engineering challenges. I'm also exploring Generative AI, RAG architectures, AI agents, and Model Context Protocol (MCP). Here you'll find my projects, experiments, and contributions across Data Engineering and AI.",
   "now": "Building data engineering projects, exploring Azure AI, RAG, AI agents, and distributed systems.",
   "links": [
+     {
+      "kind": "website",
+      "label": "Live Portfolio",
+      "handle": "yashvaghasiya81.github.io",
+      "url": "https://yashvaghasiya81.github.io"
+    },
     {
       "kind": "linkedin",
       "label": "LinkedIn",
